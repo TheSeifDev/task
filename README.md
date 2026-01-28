@@ -1,5 +1,4 @@
 # Task 2 – Git & GitHub 
-Fork Repository 
 Fork this repository on your personal account
 Add a folder with your name
 
